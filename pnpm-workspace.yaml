@@ -1,2 +1,4 @@
+packages:
+  - "."
 allowBuilds:
   web-component-base: false
