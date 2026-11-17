@@ -7,6 +7,13 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@ayo-run/status-indicator':
+        specifier: ^3.2.0
+        version: 3.2.0(web-component-base@6.2.1)
+      web-component-base:
+        specifier: ^6.2.1
+        version: 6.2.1
     devDependencies:
       '@11ty/eleventy':
         specifier: ^3.1.6
@@ -52,6 +59,11 @@ packages:
   '@11ty/recursive-copy@4.0.4':
     resolution: {integrity: sha512-oI7m8pa7/IAU/3lqRU9vjBbs20iKFo7x+1K9kT3aVira6scc1X9MjBdgLCHzLJeJ7iB6wydioA+kr9/qPnvmlQ==}
     engines: {node: '>=18'}
+
+  '@ayo-run/status-indicator@3.2.0':
+    resolution: {integrity: sha512-MeUxWCWzWtBUInjrPg2JFZ+5oeGUynS2tFeI8LoRyoxdxDqLePfC1yt6dS7WZrs/fxxXw2OkFGmpVGVdAsC3Rw==}
+    peerDependencies:
+      web-component-base: ^6.2.1
 
   '@sindresorhus/slugify@2.2.1':
     resolution: {integrity: sha512-MkngSCRZ8JdSOCHRaYd+D01XhvU3Hjy6MGl06zhOk614hp9EOAp5gIkBeQg7wtmxpitU6eAL4kdiRMcJa2dlrw==}
@@ -521,6 +533,9 @@ packages:
   urlpattern-polyfill@10.1.0:
     resolution: {integrity: sha512-IGjKp/o0NL3Bso1PymYURCJxMPNAf/ILOpendP9f5B6e1rTJgdgiOvgfoT8VxCAdY+Wisb9uhGaJJf3yZ2V9nw==}
 
+  web-component-base@6.2.1:
+    resolution: {integrity: sha512-UK71+YkMr/bIy/VyeC1XexJ8sI0EJw3qt9ESlB/0F1qaKfRhLpU2QH6J2NAtjqLPa5dCYNf46YpEKMBW9dWkVA==}
+
   ws@8.21.3:
     resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
     engines: {node: '>=10.0.0'}
@@ -631,6 +646,10 @@ snapshots:
       junk: 3.1.0
       minimatch: 3.1.5
       slash: 3.0.0
+
+  '@ayo-run/status-indicator@3.2.0(web-component-base@6.2.1)':
+    dependencies:
+      web-component-base: 6.2.1
 
   '@sindresorhus/slugify@2.2.1':
     dependencies:
@@ -1034,5 +1053,7 @@ snapshots:
   unpipe@1.0.0: {}
 
   urlpattern-polyfill@10.1.0: {}
+
+  web-component-base@6.2.1: {}
 
   ws@8.21.3: {}
