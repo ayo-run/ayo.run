@@ -43,12 +43,6 @@
     "label": "draw.ayo.run"
   },
   {
-    "name": "Code",
-    "project": "https://coder.com/solutions/workspaces",
-    "url": "https://code.ayo.run",
-    "label": "code.ayo.run"
-  },
-  {
     "name": "Uptime Kuma",
     "project": "https://uptimekuma.org",
     "url": "https://up.ayo.run/status/all",
