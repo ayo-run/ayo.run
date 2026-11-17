@@ -3,13 +3,15 @@
     "name": "Coolify",
     "project": "http://coolify.io/",
     "url": "https://host.ayo.run/",
-    "label": "host.ayo.run"
+    "label": "host.ayo.run",
+    "monitor": 2
   },
   {
     "name": "Immich",
     "project": "http://immich.app/",
     "url": "https://pics.ayo.run/",
-    "label": "pics.ayo.run"
+    "label": "pics.ayo.run",
+    "monitor": 3
   },
   {
     "name": "ownCloud",
@@ -22,25 +24,29 @@
     "name": "Vaultwarden",
     "project": "https://github.com/dani-garcia/vaultwarden#readme",
     "url": "https://pass.ayo.run/",
-    "label": "pass.ayo.run"
+    "label": "pass.ayo.run",
+    "monitor": 4
   },
   {
     "name": "Forgejo",
     "project": "https://forgejo.org",
     "url": "https://git.ayo.run/ayo",
-    "label": "git.ayo.run"
+    "label": "git.ayo.run",
+    "monitor": 5
   },
   {
     "name": "Open WebUI",
     "project": "https://github.com/open-webui/open-webui#readme",
     "url": "https://ai.ayo.run",
-    "label": "ai.ayo.run"
+    "label": "ai.ayo.run",
+    "monitor": 6
   },
   {
     "name": "Excalidraw",
     "project": "https://github.com/excalidraw/excalidraw",
     "url": "https://draw.ayo.run",
-    "label": "draw.ayo.run"
+    "label": "draw.ayo.run",
+    "monitor": 7
   },
   {
     "name": "Uptime Kuma",
