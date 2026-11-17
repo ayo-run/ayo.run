@@ -30,11 +30,19 @@ async function fetchState(id) {
   }
 }
 
+// Up gets a subtle heartbeat, down keeps its alarm; neither under reduced motion.
+const PULSE = new Set(["up", "down"]);
+
+function setPulse(el) {
+  el.toggleAttribute("pulse", PULSE.has(el.dataset.state) && !reduceMotion.matches);
+}
+
 function render(el, state) {
   const text = `Status: ${state}`;
   if (STATUS[state]) el.setAttribute("status", STATUS[state]);
   else el.removeAttribute("status");
-  el.toggleAttribute("pulse", state === "down" && !reduceMotion.matches);
+  el.dataset.state = state;
+  setPulse(el);
   el.title = text;
   el.querySelector(".visually-hidden").textContent = text;
 }
@@ -48,3 +56,6 @@ async function refresh() {
 
 refresh();
 setInterval(refresh, REFRESH_MS);
+reduceMotion.addEventListener("change", () =>
+  document.querySelectorAll("status-indicator[data-state]").forEach(setPulse),
+);

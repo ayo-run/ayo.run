@@ -28,9 +28,23 @@
       place-content: safe center;
       display: grid;
     }
-    status-indicator {
-      display: inline-block;
-      width: 1em;
+    /* The status indicator is each app's list marker: it sits in the gutter
+       where the bullet was, centred on the first line, with a fixed box so
+       nothing moves when the element is defined or a status arrives. */
+    .apps li {
+      position: relative;
+      list-style: none;
+    }
+    .apps status-indicator {
+      position: absolute;
+      top: 0;
+      left: -1.5em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.5em;
+      height: 1.5em;
+      height: 1lh;
     }
     .visually-hidden {
       position: absolute;
@@ -56,14 +70,16 @@
   <div>
   <main>
     <h1>What's running?</h1>
-    <ul>
+    <ul class="apps">
       {%- for app in apps %}
       <li>
-        <a href="{{ app.project }}"><strong>{{ app.name }}</strong></a> &middot;
-        <a href="{{ app.url }}">{{ app.label }}</a>
         {%- if app.monitor %}
         <status-indicator data-monitor="{{ app.monitor }}" title="Status: unknown"><span class="visually-hidden">Status: unknown</span></status-indicator>
+        {%- else %}
+        <status-indicator title="Status: not monitored"><span class="visually-hidden">Status: not monitored</span></status-indicator>
         {%- endif %}
+        <a href="{{ app.project }}"><strong>{{ app.name }}</strong></a> &middot;
+        <a href="{{ app.url }}">{{ app.label }}</a>
       </li>
       {%- endfor %}
     </ul>
