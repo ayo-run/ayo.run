@@ -13,7 +13,6 @@ const STATUS = {
 };
 const TIMEOUT_MS = 5_000;
 const REFRESH_MS = 5 * 60_000; // same cadence as Kuma's own status page
-const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 async function fetchState(id) {
   const controller = new AbortController();
@@ -30,19 +29,10 @@ async function fetchState(id) {
   }
 }
 
-// Up gets a subtle heartbeat, down keeps its alarm; neither under reduced motion.
-const PULSE = new Set(["up", "down"]);
-
-function setPulse(el) {
-  el.toggleAttribute("pulse", PULSE.has(el.dataset.state) && !reduceMotion.matches);
-}
-
 function render(el, state) {
   const text = `Status: ${state}`;
   if (STATUS[state]) el.setAttribute("status", STATUS[state]);
   else el.removeAttribute("status");
-  el.dataset.state = state;
-  setPulse(el);
   el.title = text;
   el.querySelector(".visually-hidden").textContent = text;
 }
@@ -56,6 +46,3 @@ async function refresh() {
 
 refresh();
 setInterval(refresh, REFRESH_MS);
-reduceMotion.addEventListener("change", () =>
-  document.querySelectorAll("status-indicator[data-state]").forEach(setPulse),
-);
