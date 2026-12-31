@@ -17,7 +17,8 @@
     "name": "ownCloud",
     "project": "https://owncloud.com/",
     "url": "https://drive.ayo.run/",
-    "label": "drive.ayo.run"
+    "label": "drive.ayo.run",
+    "monitor": 20
   },
 
   {
@@ -52,18 +53,21 @@
     "name": "Uptime Kuma",
     "project": "https://uptimekuma.org",
     "url": "https://up.ayo.run/status/all",
-    "label": "up.ayo.run"
+    "label": "up.ayo.run",
+    "monitor": 23
   },
   {
     "name": "BentoPDF",
     "project": "https://github.com/alam00000/bentopdf#readme",
     "url": "https://pdf.ayo.run",
-    "label": "pdf.ayo.run"
+    "label": "pdf.ayo.run",
+    "monitor": 21
   },
   {
     "name": "Readeck",
     "project": "https://readeck.org",
     "url": "https://read.ayo.run",
-    "label": "read.ayo.run"
+    "label": "read.ayo.run",
+    "monitor": 22
   }
 ]
